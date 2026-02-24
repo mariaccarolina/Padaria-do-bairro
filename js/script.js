@@ -16,6 +16,9 @@ function calcularTaxaEntrega(distancia){
     }
 }
 
+
+
+//çççç
 calcularTaxaEntrega(20);
 
 // função tradicional
